@@ -1,0 +1,5 @@
+﻿Anio,Indice_t,Media_Esperada_mu_t,DE_Predictiva_sigma,Max_Densidad_f_mu,IC_95_Inferior,IC_95_Superior,Prob_Y_mayor_134_pct,Prob_Y_mayor_150_pct,Prob_Y_mayor_180_pct
+2027,5,143.2,29.48,0.0135,49.4,237.0,62.3,40.9,10.6
+2028,6,158.8,34.04,0.0117,50.5,267.1,76.7,60.2,26.7
+2029,7,174.4,39.13,0.0102,49.9,298.9,84.9,73.4,44.3
+2030,8,190.0,44.57,0.009,48.2,331.8,89.6,81.5,58.9
