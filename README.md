@@ -248,11 +248,14 @@ Se diseñó un sistema integrado de **12 KPIs SMART** articulados con las cuatro
 
 Documentos anexos: 
 
-Fase 4 - Diseño y construcción de dashboard de inteligencia de negocios wil.docx
+Fase 4 - Diseño y construcción de dashboard de inteligencia de negocios wil.docx 
 
-Taller_LLM_Scopus_jose.ipynb
+Taller_LLM_Scopus_jose.ipynb 
 
-Análisis Técnico y Estructurado del Dashboard de Inte.pdf
+Análisis Técnico y Estructurado del Dashboard de Inte.pdf 
+
+Reporte_Ejecutivo_LLM_Salud_Colombia_2022_2030.md 
+
 
 ---
 
