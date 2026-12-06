@@ -260,6 +260,8 @@ base scopus crisis salud.csv
 
 dashboard_crisis_salud.html
 
+evolucion_sentimiento_anual.csv
+
 ---
 
 ## 5. Conclusiones
