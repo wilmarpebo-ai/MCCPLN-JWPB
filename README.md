@@ -258,6 +258,8 @@ Reporte_Ejecutivo_LLM_Salud_Colombia_2022_2030.md
 
 base scopus crisis salud.csv
 
+dashboard_crisis_salud.html
+
 ---
 
 ## 5. Conclusiones
