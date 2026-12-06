@@ -246,6 +246,7 @@ Se diseñó un sistema integrado de **12 KPIs SMART** articulados con las cuatro
   - *Trayectoria:* Base 2026: **28,0 %** $\rightarrow$ Meta 2028: **55,0 %** $\rightarrow$ Meta 2030: **80,0 %**.
   - *Umbrales y Acción:* Verde $\ge 75,0\,\%$; Ámbar $50,0\,\% - 74,9\,\%$; Rojo $< 50,0\,\%$ (alianzas universidad-empresa-Estado para transferencia rápida de evidencia Scopus).
 
+Taller_LLM_Scopus_jose.ipynb
 ---
 
 ## 5. Conclusiones
