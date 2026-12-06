@@ -262,6 +262,8 @@ dashboard_crisis_salud.html
 
 evolucion_sentimiento_anual.csv
 
+exercise_phase_jose_peralta final.ipynb
+
 ---
 
 ## 5. Conclusiones
