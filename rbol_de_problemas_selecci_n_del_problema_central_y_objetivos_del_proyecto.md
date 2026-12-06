@@ -1,4 +1,4 @@
-# 🌳 Diagnóstico Estratégico: Árbol de Problemas, Selección del Problema Central y Formulación de Objetivos
+# Diagnóstico Estratégico: Árbol de Problemas, Selección del Problema Central y Formulación de Objetivos
 
 **Proyecto:** Observatorio Analítico de la Crisis y Reforma de los Sistemas de Salud en Colombia (SGSSS)  
 **Curso:** Métodos Cuantitativos y Cualitativos para los Negocios (Código: 107071)  
