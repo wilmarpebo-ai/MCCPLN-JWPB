@@ -256,6 +256,7 @@ Análisis Técnico y Estructurado del Dashboard de Inte.pdf
 
 Reporte_Ejecutivo_LLM_Salud_Colombia_2022_2030.md 
 
+base scopus crisis salud.csv
 
 ---
 
