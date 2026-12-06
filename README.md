@@ -264,6 +264,8 @@ evolucion_sentimiento_anual.csv
 
 exercise_phase_jose_peralta final.ipynb
 
+rbol_de_problemas_selecci_n_del_problema_central_y_objetivos_del_proyecto.md
+
 ---
 
 ## 5. Conclusiones
