@@ -247,6 +247,8 @@ Se diseñó un sistema integrado de **12 KPIs SMART** articulados con las cuatro
   - *Umbrales y Acción:* Verde $\ge 75,0\,\%$; Ámbar $50,0\,\% - 74,9\,\%$; Rojo $< 50,0\,\%$ (alianzas universidad-empresa-Estado para transferencia rápida de evidencia Scopus).
 
 Taller_LLM_Scopus_jose.ipynb
+Análisis Técnico y Estructurado del Dashboard de Inte.pdf
+
 ---
 
 ## 5. Conclusiones
